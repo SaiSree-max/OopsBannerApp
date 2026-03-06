@@ -1,5 +1,19 @@
 class OopsBannerApp {
+
     public static void main(String[] args) {
-        system.out.println(x: "hello");
+
+        // Optional greeting
+        System.out.println("hello");
+
+        // OOPS ASCII Banner
+        System.out.println(" *****    *****    ******    ***** ");
+        System.out.println("*     *  *     *   *     *  *     *");
+        System.out.println("*     *  *     *   *     *  *      ");
+        System.out.println("*     *  *     *   ******    ***** ");
+        System.out.println("*     *  *     *   *              *");
+        System.out.println("*     *  *     *   *        *     *");
+        System.out.println(" *****    *****    *         ***** ");
+
     }
+
 }
